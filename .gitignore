@@ -1,0 +1,12 @@
+
+node_modules/
+.next/
+out/
+.env
+.env.*
+!.env.example
+*.tsbuildinfo
+dist/
+build/
+public/siddhartha.mp4
+.DS_Store
